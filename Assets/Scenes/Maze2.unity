@@ -465,7 +465,7 @@ MonoBehaviour:
   m_SelectionSources:
     rid: 8639940480941162496
   m_FalloffIntensity: 0.5
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
@@ -506,6 +506,10 @@ MonoBehaviour:
     RefIds:
     - rid: -2
       type: {class: , ns: , asm: }
+    - rid: 2400306599943209086
+      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_Cache: []
     - rid: 8639940480941162496
       type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
@@ -513,7 +517,7 @@ MonoBehaviour:
         m_SelectedSource:
           rid: -2
         m_Provider2DCache:
-          rid: -2
+          rid: 2400306599943209086
 --- !u!4 &619394802
 Transform:
   m_ObjectHideFlags: 0
@@ -718,6 +722,7 @@ MonoBehaviour:
   nextScene: Maze1
   isDeathDoor: 0
   isEscapeDoor: 0
+  gameTime: 60
 --- !u!1 &1000538845
 GameObject:
   m_ObjectHideFlags: 0
@@ -873,6 +878,7 @@ MonoBehaviour:
   nextScene: Maze3
   isDeathDoor: 0
   isEscapeDoor: 0
+  gameTime: 60
 --- !u!1 &1253342974
 GameObject:
   m_ObjectHideFlags: 0
@@ -1028,6 +1034,7 @@ MonoBehaviour:
   nextScene: Maze2
   isDeathDoor: 0
   isEscapeDoor: 0
+  gameTime: 60
 --- !u!1 &1311048675
 GameObject:
   m_ObjectHideFlags: 0
@@ -1183,6 +1190,7 @@ MonoBehaviour:
   nextScene: Maze2
   isDeathDoor: 0
   isEscapeDoor: 0
+  gameTime: 60
 --- !u!1 &1652424821
 GameObject:
   m_ObjectHideFlags: 0
@@ -1349,11 +1357,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 198670245403937858, guid: cb6a31efb2d79b8498d8b711becd126b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -84
+      value: -85
       objectReference: {fileID: 0}
     - target: {fileID: 198670245403937858, guid: cb6a31efb2d79b8498d8b711becd126b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -5.1
+      value: -6
       objectReference: {fileID: 0}
     - target: {fileID: 198670245403937858, guid: cb6a31efb2d79b8498d8b711becd126b, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1390,6 +1398,10 @@ PrefabInstance:
     - target: {fileID: 4136082596678453057, guid: cb6a31efb2d79b8498d8b711becd126b, type: 3}
       propertyPath: m_Name
       value: HeroKnight
+      objectReference: {fileID: 0}
+    - target: {fileID: 4350447083048803886, guid: cb6a31efb2d79b8498d8b711becd126b, type: 3}
+      propertyPath: orthographic size
+      value: 9
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
