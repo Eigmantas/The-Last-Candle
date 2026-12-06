@@ -9,10 +9,22 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
+    path: Assets/Scenes/Maze1.unity
+    guid: 300ed805f521b1b449638ed9ee711ebb
+  - enabled: 1
+    path: Assets/Scenes/Maze2.unity
+    guid: 69ac34b9df208ce49aed3e93ba321a4c
+  - enabled: 1
+    path: Assets/Scenes/Maze3.unity
+    guid: 3d04a19d5f0bf4f44946378069301142
+  - enabled: 1
+    path: Assets/Scenes/Maze4.unity
+    guid: a09d770415c92fb489d8dd6e8ccb8784
+  - enabled: 1
     path: Assets/Scenes/Room2.unity
     guid: 919402df7c90d554495ea0642fce43a2
   - enabled: 1
-    path: Assets/Scenes/Room3.unity
+    path: Assets/Scenes/room3.unity
     guid: eff9e3a6ef8699e428999132999b4981
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
